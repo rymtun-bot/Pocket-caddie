@@ -279,6 +279,8 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   only ~4 yd apart: loft check after Dec 1). Golfer confirmed 11/27: replace worked, My yardages correct (7i choked removed). Before Dec 1: range check of the Cleveland PW and 50° full on turf; fat contact
   (mat first) on full-hinge PW/9i pitches (press left, hands lead, towel/tape line); grip-end check (practice/hand-positions-backswing.png);
   chip drills with the 50°, lag putting. Still unanswered: soft practice-ball type, 11/18 range wind, the 11/21 LW-tagged set.
+  Loft and lie check (golfer, 2026-11-28; club shop, not a full fitting, do soon): 8i/9i lofts, RSi 7 lie (impact marks first),
+  wedge lofts (47/50/54/58), iron lengths; full fitting later once the swing is stable (practice/test-plan-patio-and-range.txt).
   Session checklists: practice/test-plan-patio-and-range.txt, practice/setup-checklist-by-club.txt, practice/preshot-routine.txt.
 - Current two-week plan and pre-shot routine: `practice/plan-2026-11.md` (first real round planned Tuesday 2026-12-01).
 - Day-by-day session list to Dec 1: `practice/daily-sessions.md`.
