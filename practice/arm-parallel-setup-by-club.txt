@@ -9,36 +9,16 @@ All - Lead foot at address: slightly more toward the inside (big toe side)
 All - Backswing: trail foot pressure moves to the inside and heel; lead foot stays planted (no rolling to the outside)
 All - Downswing: pressure into the lead foot first, then toward the lead heel as you turn through
 All - Finish: about 90% lead foot, on the lead heel; trail foot up on its toe
-58 deg - Ball: middle of the stance
-58 deg - Head face-on: over the ball
-58 deg - Stance: about hip width (narrower than shoulders)
-58 deg - Grip end: left side of the buckle, small forward lean
-58 deg - Weight: 60-65% lead / 35-40% trail
-54 deg - Ball: middle of the stance
-54 deg - Head face-on: over the ball
-54 deg - Stance: about hip width (narrower than shoulders)
-54 deg - Grip end: left side of the buckle, small forward lean
-54 deg - Weight: 60-65% lead / 35-40% trail
-50 deg - Ball: middle of the stance
-50 deg - Head face-on: over the ball
-50 deg - Stance: about hip width (narrower than shoulders)
-50 deg - Grip end: left side of the buckle, small forward lean
-50 deg - Weight: 60-65% lead / 35-40% trail
-PW 47 - Ball: middle, or a touch back for a lower control shot
-PW 47 - Head face-on: over the ball, chest slightly ahead
-PW 47 - Stance: a little narrower than shoulders
-PW 47 - Grip end: left side of the buckle (ball back = a little more lean, same hand spot)
-PW 47 - Weight: 60-65% lead / 35-40% trail
-9i - Ball: a touch back of middle (about half a ball)
-9i - Head face-on: over the ball, chest slightly ahead
-9i - Stance: a little narrower than shoulders
-9i - Grip end: left side of the buckle, hands at the inner left thigh
-9i - Weight: 60% lead / 40% trail
-8i - Ball: a touch back of middle (about half a ball)
-8i - Head face-on: over the ball, chest slightly ahead
-8i - Stance: a little narrower than shoulders
-8i - Grip end: left side of the buckle, hands at the inner left thigh
-8i - Weight: 60% lead / 40% trail
+Wedges 50, 54, 58 - Ball: middle of the stance
+Wedges 50, 54, 58 - Head face-on: over the ball
+Wedges 50, 54, 58 - Stance: about hip width (narrower than shoulders)
+Wedges 50, 54, 58 - Grip end: left side of the buckle, small forward lean
+Wedges 50, 54, 58 - Weight: 60-65% lead / 35-40% trail
+PW 47, 9i, 8i - Ball: PW middle (a touch back for a lower control shot); 9i and 8i a touch back of middle (about half a ball)
+PW 47, 9i, 8i - Head face-on: over the ball, chest slightly ahead
+PW 47, 9i, 8i - Stance: a little narrower than shoulders
+PW 47, 9i, 8i - Grip end: left side of the buckle, hands at the inner left thigh (ball back = a little more lean, same hand spot)
+PW 47, 9i, 8i - Weight: PW 60-65% lead / 35-40% trail; 9i and 8i 60% lead / 40% trail
 7i punch - Ball: 1 ball-width back of middle
 7i punch - Head face-on: just ahead of the ball, chest ahead
 7i punch - Stance: about shoulder width, a touch narrower
