@@ -128,7 +128,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
     <a class="chip" href="swing.html?v=14h#tempo" style="font-weight:700">🎵 Tempo count</a>
     <button class="chip" id="prOpen" style="cursor:pointer;font-weight:700">📈 Progress</button>
     <button class="chip" id="ptOpen" style="cursor:pointer;font-weight:700">⛳ Putting</button>
-    <button class="chip" id="verChip" title="Get the latest version" style="cursor:pointer">v 27 Nov (j) ⟳</button>
+    <button class="chip" id="verChip" title="Get the latest version" style="cursor:pointer">v 30 Nov (a) ⟳</button>
   </div>
 </header>
 
@@ -333,7 +333,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
       except on the yardage, walk-and-mark and save-the-green screens and the hole map. "👂 Keep listening" needs the screen on.</p>
       <p class="note" style="margin:8px 0 0">Text size (all Pocket Caddie pages, including the guide and Swing Frames)</p>
       <div class="row"><button id="updBtn">⟳ Get the latest version of Pocket Caddie</button></div>
-      <p class="note" style="margin:0">Version: 27 Nov (j). Your clubs, greens and notes are kept.</p>
+      <p class="note" style="margin:0">Version: 30 Nov (a). Your clubs, greens and notes are kept.</p>
       <div class="row" role="group" aria-label="Text size"><button data-ts="1">Normal</button><button data-ts="1.2">Large</button><button data-ts="1.4">Extra large</button></div>
       <p class="note">Dark screen uses less battery on iPhones with OLED displays. Lowering screen brightness helps most.</p>
     </section>
@@ -1316,7 +1316,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
     let last = "", k = 0;
     const order = OVERPASS.slice(ovGood).concat(OVERPASS.slice(0, ovGood));   // the server that answered last time goes first
     for (const u of order) {
-      k++; if (label && $("hmStatus")) $("hmStatus").textContent = `Pocket Caddie 27 Nov (j) · ${label} (OpenStreetMap server ${k} of ${OVERPASS.length})…`;
+      k++; if (label && $("hmStatus")) $("hmStatus").textContent = `Pocket Caddie 30 Nov (a) · ${label} (OpenStreetMap server ${k} of ${OVERPASS.length})…`;
       try {
         const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 25000);   // a busy server can hang: give up after 25 s
         const r = await fetch(u, { method: "POST", body: "data=" + encodeURIComponent(q), headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal: ctl.signal });
@@ -1356,7 +1356,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
     if (cached && cached.v === 8 && Date.now() - cached.at < 7 * 864e5) return cached;
     let c = (S.coursePt || {})[id] || COURSE_PT[id] || (fix && { lat: fix.lat, lon: fix.lon }); if (!c) return null;
     // the course data saved on the Pocket Caddie site (tools/fetch_osm.py) is quick; the live servers are the fallback
-    if ($("hmStatus")) $("hmStatus").textContent = "Pocket Caddie 27 Nov (j) · Loading the course map data…";
+    if ($("hmStatus")) $("hmStatus").textContent = "Pocket Caddie 30 Nov (a) · Loading the course map data…";
     let pre = null;
     try { const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 15000);
       const r = await fetch(`osm/${id}.json?d=${new Date().toISOString().slice(0, 10)}`, { signal: ctl.signal }); clearTimeout(tm);
@@ -1698,7 +1698,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
     hm.shown = true;   // moving to a hole the map knows nothing about keeps the current view instead of zooming out
     setTimeout(() => hm.map.invalidateSize(), 50);
     $("hmOut").textContent = "Tap the map to measure.";
-    $("hmStatus").textContent = "Pocket Caddie 27 Nov (j) · Looking up the course on OpenStreetMap…";
+    $("hmStatus").textContent = "Pocket Caddie 30 Nov (a) · Looking up the course on OpenStreetMap…";
     const o = await hmOsm(S.cur.course);   // hole lines and numbers, where OpenStreetMap has them
     hm.osmInfo = o ? `OpenStreetMap${hm.osmSrc && hm.osmSrc !== "live" ? " (" + hm.osmSrc + ")" : ""}: course outline ${o.outline.length ? "found" + (o.name ? ` (${o.name})` : "") : "not found" + ((o.courses || []).length ? ` (courses nearby: ${o.courses.join(", ")})` : "")}, ${o.holes.length} hole lines, ${(o.greens || []).length} greens.` : (hm.osmErr || "OpenStreetMap: couldn't load.");
     $("hmCredit").innerHTML = HM_LAYERS[hm.layer][2] + "<br>" + hm.osmInfo + ((S.georefAuto || {})[S.cur.course] ? " Placed automatically." : (S.georef[S.cur.course] || []).length ? " Lined up from your taps." : "");
@@ -1708,7 +1708,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
       else auto = "Couldn't place it automatically from that.";
     } else if ((S.georefAuto || {})[S.cur.course] && (S.georef[S.cur.course] || []).length) auto = `Placed automatically from ${S.georefAuto[S.cur.course].how}.`;
     else if ((S.georef[S.cur.course] || []).length) auto = "Lined up from your taps.";
-    $("hmStatus").textContent = `Pocket Caddie 27 Nov (j) · ${hm.osmInfo} ${auto}`;
+    $("hmStatus").textContent = `Pocket Caddie 30 Nov (a) · ${hm.osmInfo} ${auto}`;
     if (o && hm.map) {
       if (hm.osm) { hm.map.removeLayer(hm.osm); hm.osm = null; }   // only the current hole is drawn
       if (!o.holes.length && !(S.georef[S.cur.course] || []).length) toast(o.nearby ? `OpenStreetMap's hole lines here belong to other courses. Use 🧭 Set up this course.` : "OpenStreetMap has no hole lines for this course. Use 🧭 Set up this course.");
@@ -2957,7 +2957,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
         ["📏 My course distances", () => courseDistances()],
         S.mock ? ["🪑 End the seated round", () => mockEnd()] : ["🪑 Seated round: pretend round at Westchester or Rancho", () => step("mockStart")],
         ["Change course or tees", () => step("course")],
-        ["⟳ Get the latest version (you have 27 Nov (j))", () => location.replace(location.pathname + "?v=" + Date.now())],
+        ["⟳ Get the latest version (you have 30 Nov (a))", () => location.replace(location.pathname + "?v=" + Date.now())],
         ["Show the full app", () => { $("wiz").hidden = true; renderAll(); }]]);
     }
     if (name === "yds") {   // one thing: the yardage
@@ -3359,6 +3359,8 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
   const DIAGRAMS = [   // golfer's request 2026-11-27: show the practice diagrams with the drills
     ["practice/hand-positions-backswing.svg", "Half hinge and full hinge: face-on and from behind"],
     ["practice/hand-path-top-view.svg", "Hand path from above: hands stay in front of the chest; chest, hips back and through"]];
+  // arm-parallel setup by club (golfer's request 2026-11-30; same text as practice/arm-parallel-setup-by-club.txt)
+  const ARMPAR = [["Every club", ["Face-on = camera in front of you; from behind = camera behind you looking at the target", "Eyes from behind: inside the ball line, about over the toes (never over the ball; that is putting only)", "Hands at the inner left thigh, a little ahead of the ball; arms hang, about a fist from the thighs", "Grip end face-on: points at the left side of the belt buckle / zipper (between buckle and left hip), not the centre of the chest and not the left pocket", "Grip end from behind: about a fist from the thighs; longer clubs sit a little farther out", "Within each foot at address: balls of the feet / mid-foot (over the laces), heels light but down; not on the toes", "Toes = reaching and heel strikes or shanks; heels = standing up and thin shots", "Lead foot at address: slightly more toward the inside (big toe side)", "Backswing: trail foot pressure moves to the inside and heel; lead foot stays planted (no rolling to the outside)", "Downswing: pressure into the lead foot first, then toward the lead heel as you turn through", "Finish: about 90% lead foot, on the lead heel; trail foot up on its toe"]], ["58°", ["Ball: middle of the stance", "Head face-on: over the ball", "Stance: about hip width (narrower than shoulders)", "Grip end: left side of the buckle, small forward lean", "Weight: 60-65% lead / 35-40% trail"]], ["54°", ["Ball: middle of the stance", "Head face-on: over the ball", "Stance: about hip width (narrower than shoulders)", "Grip end: left side of the buckle, small forward lean", "Weight: 60-65% lead / 35-40% trail"]], ["50°", ["Ball: middle of the stance", "Head face-on: over the ball", "Stance: about hip width (narrower than shoulders)", "Grip end: left side of the buckle, small forward lean", "Weight: 60-65% lead / 35-40% trail"]], ["PW (Cleveland 47°)", ["Ball: middle, or a touch back for a lower control shot", "Head face-on: over the ball, chest slightly ahead", "Stance: a little narrower than shoulders", "Grip end: left side of the buckle (ball back = a little more lean, same hand spot)", "Weight: 60-65% lead / 35-40% trail"]], ["9i", ["Ball: a touch back of middle (about half a ball)", "Head face-on: over the ball, chest slightly ahead", "Stance: a little narrower than shoulders", "Grip end: left side of the buckle, hands at the inner left thigh", "Weight: 60% lead / 40% trail"]], ["8i", ["Ball: a touch back of middle (about half a ball)", "Head face-on: over the ball, chest slightly ahead", "Stance: a little narrower than shoulders", "Grip end: left side of the buckle, hands at the inner left thigh", "Weight: 60% lead / 40% trail"]], ["7i punch", ["Ball: 1 ball-width back of middle", "Head face-on: just ahead of the ball, chest ahead", "Stance: about shoulder width, a touch narrower", "Grip end: toward the inner left hip crease (more lean from the ball being back; hands not past the left thigh)", "Weight: 60-65% lead / 35-40% trail, stays on the lead side; finish low and short"]]];
   function drills() {
     if (S.drills.day !== today()) S.drills = { day: today(), done: [] };
     const n = S.drills.done.length;
@@ -3368,6 +3370,10 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
         <div style="flex:1"><b>${esc(d[1])}</b><br><span class="note">${esc(d[2])}</span></div>
         <button data-drsay="${i}" aria-label="Read ${esc(d[1])}" style="flex:none">🔊</button></div>`).join("")).join("")
       + `<div class="row"><button id="drAll">🔊 Read all</button></div>`
+      + `<h3 style="margin:8px 0 0">Arm-parallel setup by club</h3><p class="note" style="margin:0">Ball, head and eyes, grip end, stance and weight. Tap a club to open it; 🔊 reads it.</p>`
+      + ARMPAR.map((g, i) => `<details style="margin:4px 0;border:1px solid var(--line,#ddd);border-radius:8px;padding:6px 8px"${i === 0 ? " open" : ""}>
+          <summary style="font-weight:bold;cursor:pointer">${esc(g[0])} <button data-apsay="${i}" aria-label="Read ${esc(g[0])}" style="float:right">🔊</button></summary>
+          <ul style="margin:6px 0 0;padding-left:20px">${g[1].map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")
       + `<h3 style="margin:8px 0 0">Diagrams</h3><p class="note" style="margin:0">Tap a picture to open it full size; it stays sharp when you pinch to zoom.</p>`
       + DIAGRAMS.map(d => `<a href="${d[0]}" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:inherit">
           <img src="${d[0]}" alt="${esc(d[1])}" loading="lazy" style="width:100%;border:1px solid var(--line,#ddd);border-radius:8px;background:#fff">
@@ -3600,6 +3606,7 @@ nav button[aria-selected=true] { color: var(--ink); background: var(--bg) }
     else if (t.dataset.drill != null) { const i = +t.dataset.drill; S.drills.done = t.checked ? [...new Set([...S.drills.done, i])] : S.drills.done.filter(x => x !== i); save();
       if ($("drN")) $("drN").textContent = S.drills.done.length; if (S.drills.done.length === DRILLS.length) speakNow("All drills done today. Nice work."); }
     else if (t.dataset.drsay != null) { const d = DRILLS[+t.dataset.drsay]; speakNow(sayable(`${d[1]}. ${d[2]}`)); }
+    else if (t.dataset.apsay != null) { e.preventDefault(); const g = ARMPAR[+t.dataset.apsay]; speakNow(sayable(`${g[0]}. ${g[1].join(". ")}`)); }
     else if (id === "drAll") speakNow(sayable(xtSay));
     else if (id === "drOpen") drills();
     else if (id === "ydOpen" || id === "ydOpen2") yardCard();
