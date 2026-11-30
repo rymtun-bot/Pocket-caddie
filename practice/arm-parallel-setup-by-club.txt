@@ -1,6 +1,8 @@
 All - Face-on = camera in front of you; from behind = camera behind you looking at the target
 All - Eyes from behind: inside the ball line, about over the toes (never over the ball; that is putting only)
 All - Hands at the inner left thigh, a little ahead of the ball; arms hang, about a fist from the thighs
+All - Grip end face-on: points at the left side of the belt buckle / zipper (between buckle and left hip), not the centre of the chest and not the left pocket
+All - Grip end from behind: about a fist from the thighs; longer clubs sit a little farther out
 All - Within each foot at address: balls of the feet / mid-foot (over the laces), heels light but down; not on the toes
 All - Toes = reaching and heel strikes or shanks; heels = standing up and thin shots
 All - Lead foot at address: slightly more toward the inside (big toe side)
@@ -10,28 +12,35 @@ All - Finish: about 90% lead foot, on the lead heel; trail foot up on its toe
 58 deg - Ball: middle of the stance
 58 deg - Head face-on: over the ball
 58 deg - Stance: about hip width (narrower than shoulders)
+58 deg - Grip end: left side of the buckle, small forward lean
 58 deg - Weight: 60-65% lead / 35-40% trail
 54 deg - Ball: middle of the stance
 54 deg - Head face-on: over the ball
 54 deg - Stance: about hip width (narrower than shoulders)
+54 deg - Grip end: left side of the buckle, small forward lean
 54 deg - Weight: 60-65% lead / 35-40% trail
 50 deg - Ball: middle of the stance
 50 deg - Head face-on: over the ball
 50 deg - Stance: about hip width (narrower than shoulders)
+50 deg - Grip end: left side of the buckle, small forward lean
 50 deg - Weight: 60-65% lead / 35-40% trail
 PW 47 - Ball: middle, or a touch back for a lower control shot
 PW 47 - Head face-on: over the ball, chest slightly ahead
 PW 47 - Stance: a little narrower than shoulders
+PW 47 - Grip end: left side of the buckle (ball back = a little more lean, same hand spot)
 PW 47 - Weight: 60-65% lead / 35-40% trail
 9i - Ball: a touch back of middle (about half a ball)
 9i - Head face-on: over the ball, chest slightly ahead
 9i - Stance: a little narrower than shoulders
+9i - Grip end: left side of the buckle, hands at the inner left thigh
 9i - Weight: 60% lead / 40% trail
 8i - Ball: a touch back of middle (about half a ball)
 8i - Head face-on: over the ball, chest slightly ahead
 8i - Stance: a little narrower than shoulders
+8i - Grip end: left side of the buckle, hands at the inner left thigh
 8i - Weight: 60% lead / 40% trail
 7i punch - Ball: 1 ball-width back of middle
 7i punch - Head face-on: just ahead of the ball, chest ahead
 7i punch - Stance: about shoulder width, a touch narrower
+7i punch - Grip end: toward the inner left hip crease (more lean from the ball being back; hands not past the left thigh)
 7i punch - Weight: 60-65% lead / 35-40% trail, stays on the lead side; finish low and short
