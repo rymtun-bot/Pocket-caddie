@@ -283,6 +283,8 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   wedge lofts (47/50/54/58), iron lengths; full fitting later once the swing is stable (practice/test-plan-patio-and-range.txt).
   Session checklists: practice/test-plan-patio-and-range.txt, practice/setup-checklist-by-club.txt, practice/preshot-routine.txt,
   practice/arm-parallel-checklist.txt (golfer's request 2026-11-30; AnyList format, one item per line).
+  practice/arm-parallel-setup-by-club.txt (2026-11-30): ball, head/eyes, stance, weight per club for arm-parallel shots
+  (58/54/50, Cleveland 47 PW, 9i, 8i, 7i punch). Arm-parallel roles: 54 stock pitch (56); measure 58, 47, 9i, 8i full hinge next.
 - Current two-week plan and pre-shot routine: `practice/plan-2026-11.md` (first real round planned Tuesday 2026-12-01).
 - Day-by-day session list to Dec 1: `practice/daily-sessions.md`.
 - Home course game (hole-by-hole Westchester/Rancho on the patio): `practice/home-course-game.md`.
