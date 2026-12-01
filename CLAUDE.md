@@ -294,6 +294,8 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   Own continuous recognizer (apListen, no "Caddie" wake word; pauses 👂 and restores it on exit), started by the Menu tap; ignores the
   phone's own speech (kl.muteUntil); if Safari stops it, any button tap restarts it. AP_SET text must match ARMPAR / the txt file.
   Tested with a fake recognizer in Playwright; not yet on the iPhone.
+  Grip (golfer, 2026-12-01): strong lead grip, 3 knuckles, lead wrist slightly cupped at address and kept to the top. Advice: keep that
+  cup (don't flatten/bow at the top: with a strong grip that closes the face); at impact back to address or a touch flatter, never more cupped.
 - Current two-week plan and pre-shot routine: `practice/plan-2026-11.md` (first real round planned Tuesday 2026-12-01).
 - Day-by-day session list to Dec 1: `practice/daily-sessions.md`.
 - Home course game (hole-by-hole Westchester/Rancho on the patio): `practice/home-course-game.md`.
