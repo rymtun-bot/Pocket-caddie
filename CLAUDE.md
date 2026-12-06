@@ -218,6 +218,10 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   focus = smash (irons 1.25-1.35, wedges 1.15-1.25).
   Second 11/27 session (Net - 24 Shots, smash focus): 54° (SW) 88 carry, ball 74, smash 1.24, 31.7°; 50° (GW) 81, ball 71, ~1.05
   (club speed erratic); 9i 103, ball 86, 71 mph, 1.22, launch 17.7° (very low). Starts ~straight on all. Clubs tab unchanged.
+- 2026-12-06: iPhone video only (no Rapsodo), patio, 8-iron (`practice/2026-12-06-video-patio.md`; no photos in the repo).
+  From behind: thin and good full swings alike (forward bend kept, tempo ~3.5-4:1). Face-on: head moves 5-7 in toward the
+  target by impact on all three full swings (fat, heavy, good-thin) vs ~3 in on a good half swing; ball in the middle,
+  club soled 1-1.5 balls behind it. Next: ball half a ball back, sole at the ball, head within 2-3 in, half → ¾ → full.
 - 2026-11-02: Rapsodo, Westchester range, range balls: driver (two sets), Cleveland 3W, 1U, PW, 50°, 54° (`practice/2026-11-02-rapsodo-range.md`).
   Long-club launch angles misread that day; carries estimated from ball speed in the session file.
 - Warm-up (2026-11-10; WARM_BODY + WARM_DRILLS in index.html, also in practice/plan-2026-11.md): 5 body exercises
