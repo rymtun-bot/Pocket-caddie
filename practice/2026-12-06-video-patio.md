@@ -31,7 +31,9 @@ Golfer's own labels for each shot. Frames pulled from the clips at 60 fps. Dista
   For an iron the head is usually about level with its address spot, a couple of inches ahead at most, at impact.
 
 ## Next
-1. Ball half a ball back of middle (8-iron setup checklist).
+1. Ball just forward of middle for a full 8-iron (practice/setup-checklist-by-club.txt). Corrected 2026-12-13: the earlier
+   "half a ball back" came from the arm-parallel (P3) checklist, not the full swing. Moving it back half a ball is only a
+   short test if fat shots return.
 2. Sole the club right behind the ball at address.
 3. Head within about 2-3 in of its address spot until the ball has gone; lower body presses left (lead knee and hip),
    head and upper chest stay over the ball and turn. Don't hang back (that also gives fat).
