@@ -287,6 +287,8 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   wedge lofts (47/50/54/58), iron lengths; full fitting later once the swing is stable (practice/test-plan-patio-and-range.txt).
   Session checklists: practice/test-plan-patio-and-range.txt, practice/setup-checklist-by-club.txt, practice/preshot-routine.txt,
   practice/arm-parallel-checklist.txt (golfer's request 2026-11-30; AnyList format, one item per line).
+  practice/setup-positions-all-clubs.txt (golfer's request 2026-12-13; AnyList): address ball, head (face-on), right-shoulder drop and
+  weight for every club, full swing and P3 fully hinged; values from setup-checklist-by-club.txt and arm-parallel-setup-by-club.txt.
   practice/arm-parallel-setup-by-club.txt (2026-11-30): ball, head/eyes, stance, weight per club for arm-parallel shots
   (58/54/50, Cleveland 47 PW, 9i, 8i, 7i punch). Arm-parallel roles: 54 stock pitch (56); measure 58, 47, 9i, 8i full hinge next.
   In the app (build 30 Nov (a), grouped 30 Nov (b): Every club, Wedges 50-58, PW+9i+8i, 7i punch): Practice drills → "Arm-parallel setup by club" (ARMPAR, from that file;
