@@ -222,6 +222,9 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   From behind: thin and good full swings alike (forward bend kept, tempo ~3.5-4:1). Face-on: head moves 5-7 in toward the
   target by impact on all three full swings (fat, heavy, good-thin) vs ~3 in on a good half swing; ball in the middle,
   club soled 1-1.5 balls behind it. Next: ball just forward of middle (full 8i; "half a ball back" was the P3 spot, corrected 12/13), sole at the ball, head within 2-3 in, half → ¾ → full.
+- 2026-12-16: Rapsodo, patio, 9i only, two release feels, ~6 shots each: "glove logo to the corner of the sky" (tag 9i) 101/108, ~65 mph,
+  smash ~1.26 (clean rows), 24.1°, starts 3 L-3 R, carries 94-107; "release the left hinge and the right hand, like a slap" (tag PW) 109/114,
+  ~70 mph, ~1.22, 26.3°, all 1-4° R, carries 107-113 (better: speed, tighter). App mph/smash misread. MLM "9i" x2 (`practice/2026-12-16-rapsodo-patio.md`).
 - 2026-11-02: Rapsodo, Westchester range, range balls: driver (two sets), Cleveland 3W, 1U, PW, 50°, 54° (`practice/2026-11-02-rapsodo-range.md`).
   Long-club launch angles misread that day; carries estimated from ball speed in the session file.
 - Warm-up (2026-11-10; WARM_BODY + WARM_DRILLS in index.html, also in practice/plan-2026-11.md): 5 body exercises
