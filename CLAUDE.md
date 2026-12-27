@@ -225,6 +225,9 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
 - 2026-12-16: Rapsodo, patio, 9i only, two release feels, ~6 shots each: "glove logo to the corner of the sky" (tag 9i) 101/108, ~65 mph,
   smash ~1.26 (clean rows), 24.1°, starts 3 L-3 R, carries 94-107; "release the left hinge and the right hand, like a slap" (tag PW) 109/114,
   ~70 mph, ~1.22, 26.3°, all 1-4° R, carries 107-113 (better: speed, tighter). App mph/smash misread. MLM "9i" x2 (`practice/2026-12-16-rapsodo-patio.md`).
+- 2026-12-27: Rapsodo, patio, hands hip high (tags LW/SW/GW/PW = 58°/54°/50°/RSi PW; 9i not recorded): carry/total 58° 24/33 (6.8° L),
+  54° 23/33 (tightest, straight), 50° 25/37, RSi PW 26/42 (smash 1.22, widest scatter). Same carry, roll decides (as 11/21). Golfer: full 54° harder
+  than PW/9i; at hip height the 54° was best. MLM "<club> hip high" (12/27). `practice/2026-12-27-rapsodo-patio.md`.
 - 2026-11-02: Rapsodo, Westchester range, range balls: driver (two sets), Cleveland 3W, 1U, PW, 50°, 54° (`practice/2026-11-02-rapsodo-range.md`).
   Long-club launch angles misread that day; carries estimated from ball speed in the session file.
 - Warm-up (2026-11-10; WARM_BODY + WARM_DRILLS in index.html, also in practice/plan-2026-11.md): 5 body exercises
