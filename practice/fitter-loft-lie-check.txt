@@ -1,0 +1,28 @@
+LOFT AND LIE CHECK - please measure each club and write down the numbers
+
+TAYLORMADE RSi 2 IRONS (graphite, regular flex)
+Target lofts: RSi 2 stock per 2nd Swing's spec table (2ndswing.com, accessed 2026-10-26; not a TaylorMade sheet) - please confirm against your own spec.
+6-iron: measure first; target 4 deg stronger than the 7-iron (about 27 deg)
+7-iron: 31 deg - bend to 31 if more than 1 deg off
+8-iron: 35 deg - bend to 35 if more than 1 deg off
+9-iron: 40 deg - bend to 40 if more than 1 deg off
+PW: 45 deg - bend to 45 if more than 1 deg off
+Length: please measure each club (7-iron should be about 37.25 in)
+
+LIE (RSi irons)
+1. Measure the lie of each RSi iron (6i to PW) and compare with TaylorMade stock.
+2. Dynamic test with the 7-iron: lie board or impact tape, 5-10 shots with my current swing.
+   At address the toe sits up noticeably; shots have tended to start right.
+3. If the marks are clearly toward the toe or heel, bend the 7-iron to fix it, then bend the other irons by the same amount.
+4. If the marks are centred, leave the lies alone, even if the toe looks high at address.
+
+WEDGES - measure only, please do not bend
+Cleveland Tour Action REG.588 PW, stamped 47 deg: loft, lie, bounce
+Lazrus forged 50 deg (spec 8 deg bounce, 63 deg lie): loft, lie, bounce
+Lazrus forged 54 deg (spec 12 deg bounce, 63 deg lie): loft, lie, bounce
+Lazrus forged 58 deg (spec 10 deg bounce, 63 deg lie): loft, lie, bounce
+Lazrus specs: lazrusgolf.com forged 50/54/58 product page, accessed 2026-11-14.
+
+WHY
+My 8-iron and 9-iron carry about the same distance, and some wedges overlap.
+I would like even steps of 4-5 deg from the 7-iron to the PW.
