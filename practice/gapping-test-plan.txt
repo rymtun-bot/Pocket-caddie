@@ -1,14 +1,17 @@
-Gapping test - 10 balls each, Rapsodo, note the club and swing in the app
-Arm parallel - 58° (target ~38)
-Arm parallel - 50° (target ~55)
-Arm parallel - Cleveland 47° PW (target ~60)
-Arm parallel - 9i (target ~70)
-Arm parallel - 8i (target ~80)
-Full - Cleveland 47° PW (target ~89)
-Full - RSi PW (target ~100; alternate with the Cleveland in blocks of 5)
-Already measured - 54° hip high 23 carry / 33 total (12/27)
-Already measured - 54° arm parallel 48 carry / 54 total (12/28)
-Already measured - 9i full 108 (12/16)
+Gapping test - full swings first while fresh, 10 balls each, note the club and swing in the app
+Full tap-and-hold - 7i (expect ~100)
+Full tap-and-hold - 6i (expect ~110; keep only if 8+ yd past the 7i)
+Full tap-and-hold - 5U (top of the ladder)
+Arm parallel gripped down 2 in - 50° (expect ~55; fills 48-64)
+Hands between hip and arm parallel - 58° (expect ~32; fills 24-41)
+Foot powder on the face - 9i full, 5 balls (check strike: toe, heel or centre)
+Have (12/27-12/28) - 58° hip high 24
+Have - 58° arm parallel gripped down 2 in 41
+Have - 58° arm parallel 48
+Have - Cleveland PW arm parallel 64
+Have - RSi PW arm parallel 72
+Have - RSi PW full 80
+Have - 9i full 87
+Have - 8i full 91
 After - drop any row within 5 yd of another
 After - flag any gap over 12 yd
-After - RSi PW full tight at 98-102 = candidate for a free bag slot

@@ -309,7 +309,7 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   Tested with a fake recognizer in Playwright; not yet on the iPhone.
   Grip (golfer, 2026-12-01): strong lead grip, 3 knuckles, lead wrist slightly cupped at address and kept to the top. Advice: keep that
   cup (don't flatten/bow at the top: with a strong grip that closes the face); at impact back to address or a touch flatter, never more cupped.
-- Gapping test plan (golfer, 2026-12-28; AnyList): practice/gapping-test-plan.txt. Wedges only hip high or arm parallel; full swings only with the Cleveland 47°, RSi PW and irons.
+- Gapping test plan (golfer, 2026-12-29; AnyList): practice/gapping-test-plan.txt (7i/6i/5U full tap-and-hold, 50° arm parallel gripped down 2 in, 58° between hip and arm parallel, 9i strike check). Wedges only hip high or arm parallel; full swings only with the PWs and irons. Golfer uses the 12/28 tap-and-hold full numbers (about 75% effort) for now.
 - Current two-week plan and pre-shot routine: `practice/plan-2026-11.md` (first real round planned Tuesday 2026-12-01).
 - Day-by-day session list to Dec 1: `practice/daily-sessions.md`.
 - Home course game (hole-by-hole Westchester/Rancho on the patio): `practice/home-course-game.md`.
