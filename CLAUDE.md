@@ -291,7 +291,7 @@ instruction, 2026-10-31). The golfer sends each club's averages separately.
   chip drills with the 50°, lag putting. Still unanswered: soft practice-ball type, 11/18 range wind, the 11/21 LW-tagged set.
   Loft and lie check (golfer, 2026-11-28; club shop, not a full fitting, do soon): 8i/9i lofts, RSi 7 lie (impact marks first),
   wedge lofts (47/50/54/58), iron lengths; full fitting later once the swing is stable (practice/test-plan-patio-and-range.txt).
-  Sheet for the fitter (golfer, 2026-12-29): practice/fitter-loft-lie-check.txt (RSi 6i-PW loft to stock + dynamic 7i lie test; wedges measure only). AnyList version, RSi irons only: practice/fitter-rsi-irons-anylist.txt.
+  Sheet for the fitter (golfer, 2026-12-29): practice/fitter-loft-lie-check.txt (RSi 6i-PW loft to stock + dynamic 7i lie test; wedges measure only). AnyList version, RSi irons only: practice/fitter-rsi-irons-anylist.txt. Printable table (golfer, for Notes): practice/fitter-rsi-irons-table.pdf / .html.
   Session checklists: practice/test-plan-patio-and-range.txt, practice/setup-checklist-by-club.txt, practice/preshot-routine.txt,
   practice/arm-parallel-checklist.txt (golfer's request 2026-11-30; AnyList format, one item per line).
   practice/setup-positions-all-clubs.txt (golfer's request 2026-12-13; AnyList): address ball, head (face-on), right-shoulder drop and
